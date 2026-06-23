@@ -1,0 +1,16 @@
+{
+  "image_size": 640,
+  "add_threshold": 0.55,
+  "remove_threshold": 0.85,
+  "tau": 4,
+  "gap_mode": "keep_v24",
+  "provider": "Set this to the provider name used in the patch manifest.",
+  "split": "test_random31",
+  "required_paths": {
+    "patch_root": "Set this to the local provider-only patch package directory.",
+    "full_package": "Set this to the local full-image package directory.",
+    "v23_checkpoint": "Set this to the local v23 best.pt checkpoint.",
+    "v24_checkpoint": "Set this to the local v24 best.pt checkpoint.",
+    "output_dir": "Set this to a local output directory."
+  }
+}
