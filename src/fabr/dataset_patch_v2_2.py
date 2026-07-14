@@ -9,7 +9,7 @@ import numpy as np
 import torch
 from torch.utils.data import Dataset
 
-from dataset_patch_v2 import boundary_band, dilate, gap_risk_from_box, read_csv, read_mask, read_rgb
+from .dataset_patch_v2 import boundary_band, dilate, gap_risk_from_box, read_csv, read_mask, read_rgb
 
 
 def distance_channel(mask: np.ndarray, invert: bool = False, normalizer: float = 64.0) -> np.ndarray:
